@@ -59,3 +59,14 @@ O1057,2025-08-23,C013,P109,Notebook Pack,Stationery,1,300,10,270.0,Debit Card,Re
 O1058,2025-11-18,C013,P103,Headphones,Electronics,1,2500,10,2250.0,Credit Card,Delivered
 O1059,2025-08-17,C010,P107,Backpack,Accessories,2,1800,0,3600.0,Credit Card,Shipped
 O1060,2025-09-28,C015,P110,Desk Lamp,Home,2,1200,5,2280.0,Net Banking,Delivered
+O1061,2025-06-15,C021,P102,Smartphone,Electronics,1,22000,5,20900.0,UPI,Delivered
+O1062,2025-07-05,C022,P108,Smartwatch,Electronics,2,7500,10,13500.0,Credit Card,Delivered
+O1063,2025-07-30,C023,P101,Laptop,Electronics,1,55000,15,46750.0,Net Banking,Delivered
+O1064,2025-08-14,C024,P107,Backpack,Accessories,2,1800,0,3600.0,Debit Card,Shipped
+O1065,2025-08-21,C025,P104,Office Chair,Furniture,2,8500,5,16150.0,Credit Card,Delivered
+O1066,2025-09-12,C026,P105,Study Table,Furniture,1,6200,10,5580.0,UPI,Returned
+O1067,2025-09-25,C027,P103,Headphones,Electronics,3,2500,0,7500.0,COD,Delivered
+O1068,2025-10-09,C028,P110,Desk Lamp,Home,1,1200,15,1020.0,Debit Card,Cancelled
+O1069,2025-10-30,C021,P109,Notebook Pack,Stationery,2,300,0,600.0,COD,Delivered
+O1070,2025-11-25,C025,P106,Water Bottle,Home,3,450,10,1215.0,UPI,Shipped
+
