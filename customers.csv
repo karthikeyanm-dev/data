@@ -1,0 +1,21 @@
+customer_id,customer_name,email,phone,gender,city,state,segment,signup_date
+C001,Arjun Kumar,arjun1@example.com,9896233790,M,Coimbatore,Tamil Nadu,Corporate,2024-01-26
+C002,Priya Ramesh,priya2@example.com,9249827706,F,Bengaluru,Karnataka,Premium,2024-08-16
+C003,Karthik Raja,karthik3@example.com,9734036506,M,Coimbatore,Tamil Nadu,Corporate,2024-03-30
+C004,Divya Suresh,divya4@example.com,9200604502,F,Chennai,Tamil Nadu,Retail,2024-01-31
+C005,Vignesh Babu,vignesh5@example.com,9746412689,M,Bengaluru,Karnataka,Retail,2025-06-01
+C006,Meena Lakshmi,meena6@example.com,9336696312,F,Bengaluru,Karnataka,Corporate,2025-03-05
+C007,Rahul Sharma,rahul7@example.com,9914763202,M,Hyderabad,Telangana,Retail,2024-01-07
+C008,Sneha Iyer,sneha8@example.com,9398362082,F,Mumbai,Maharashtra,Retail,2024-12-14
+C009,Ashwin Prakash,ashwin9@example.com,9209747451,M,Bengaluru,Karnataka,Retail,2024-12-10
+C010,Lavanya Mohan,lavanya10@example.com,9485451171,F,Mumbai,Maharashtra,Corporate,2024-04-09
+C011,Sanjay Reddy,sanjay11@example.com,9883543540,M,Hyderabad,Telangana,Corporate,2024-02-14
+C012,Keerthana Ravi,keerthana12@example.com,9184611066,F,Coimbatore,Tamil Nadu,Premium,2025-01-22
+C013,Harish Nair,harish13@example.com,9719927151,M,Hyderabad,Telangana,Retail,2025-01-05
+C014,Pooja Venkat,pooja14@example.com,9810026086,F,Coimbatore,Tamil Nadu,Retail,2024-02-16
+C015,Dinesh Kannan,dinesh15@example.com,9349957310,M,Hyderabad,Telangana,Retail,2024-03-22
+C016,Anitha Selvam,anitha16@example.com,9586845604,F,Mumbai,Maharashtra,Premium,2024-10-11
+C017,Manoj Pillai,manoj17@example.com,9497478786,M,Kochi,Kerala,Corporate,2024-06-15
+C018,Swathi Krishnan,swathi18@example.com,9853573823,F,Bengaluru,Karnataka,Premium,2024-09-30
+C019,Gokul Murali,gokul19@example.com,9673528321,M,Coimbatore,Tamil Nadu,Premium,2024-06-24
+C020,Nandhini Ganesh,nandhini20@example.com,9596348124,F,Bengaluru,Karnataka,Corporate,2024-06-16
